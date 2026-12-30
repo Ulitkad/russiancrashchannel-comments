@@ -1,9 +1,9 @@
 // ==UserScript==
-// @name         Russian Crash Channel — Мнение экспертов
-// @namespace    https://github.com/russiancrashchannel-comments
-// @version      1.0.1
-// @description  Добавляет кнопку «Мнение экспертов» под видео канала @russiancrashchannel6171: определяет номер текущей аварии с кадра и фильтрует живые комментарии YouTube (можно листать, лайкать, отвечать).
-// @author       Antigravity
+// @name         Russian Crash Channel - Мнение экспертов
+// @namespace    https://github.com/Ulitkad/russiancrashchannel-comments
+// @version      1.0.2
+// @description  Добавляет кнопку "Мнение экспертов" под видео канала @russiancrashchannel6171: определяет номер текущей аварии с кадра и фильтрует комментарии YouTube
+// @author       Ulitkad
 // @match        https://www.youtube.com/*
 // @match        https://m.youtube.com/*
 // @run-at       document-idle
